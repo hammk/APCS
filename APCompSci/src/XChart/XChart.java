@@ -24,13 +24,18 @@ public class XChart {
         int[][] table = new int[largestVal][largestVal];
         int row, col;
         
-        for(row = 0; row < largestVal - 1; row++) {
+        for(row = 0; row < largestVal; row++) {
             
             for(col = 0; col < largestVal - 1; col++) {
-                if(col != 0) table[row][col] = row*col;
-                else table[row][col] = col;
+                if(col != 0)
+                    table[row][col] = row*col;
+                else
+                    table[row][col] = col;
             }
-            table[row][col] = row;
+            if(row != 0)
+                table[row][col] = row*col;
+            else
+                table[row][col] = row;
             
         }
         

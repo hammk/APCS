@@ -10,7 +10,7 @@ public class XChartTester
 {
     public static void main(String[] args)
     {
-        int x = 16;
+        int x = 6;
         
         int[][] multiChart = XChart.xChartMaker(x);
         System.out.print("    ");
