@@ -1,7 +1,7 @@
 package geocalc;
 
 public class Cylinder {
-    private static int radius, height;
+    private int radius, height;
     
     /**
      * Default constructor; sets instance vars radius and height.
@@ -17,7 +17,7 @@ public class Cylinder {
      * Returns volume of cylinder.
      * @return pi * r^2 * h
      */
-    public static double getVolume() {
+    public double getVolume() {
         return (Math.PI * Math.pow(radius, 2) * height);
     }
     
@@ -25,7 +25,7 @@ public class Cylinder {
      * Returns surface area of cylinder.
      * @return pi * 2 * radius * (radius + height)
      */
-    public static double getSurfaceArea() {
+    public double getSurfaceArea() {
         return (Math.PI * 2 * radius * (radius + height));
     }
     

@@ -1,7 +1,7 @@
 package geocalc;
 
 public class Cone {
-    private static int radius, height;
+    private int radius, height;
     
     /**
      * Default constructor; sets instance vars radius and height.
@@ -17,7 +17,7 @@ public class Cone {
      * Returns volume of cone.
      * @return (1/3) * pi * radius^2 * height
      */
-    public static double getVolume() {
+    public double getVolume() {
         return ((1/3) * Math.PI * Math.pow(radius, 2) * height);
     }
     
@@ -25,7 +25,7 @@ public class Cone {
      * Returns surface area of cone.
      * @return pi * radius * (radius + sqrt(height^2 + radius^2))
      */
-    public static double getSurfaceArea() {
+    public double getSurfaceArea() {
         double pyt = Math.sqrt(Math.pow(radius, 2) + Math.pow(height, 2));
         return Math.PI * radius * (radius + pyt);
     }
