@@ -1,5 +1,9 @@
 package geocalc;
 
+/**
+ * Class that defines a cone. Has two methods and two instance vars. (radius and height)
+ * @author humzahkha0143
+ */
 public class Cone {
     private int radius, height;
     

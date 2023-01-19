@@ -1,5 +1,9 @@
 package geocalc;
 
+/**
+ * Class that defines a cylinder. Has two methods and two instance vars. (radius and height)
+ * @author humzahkha0143
+ */
 public class Cylinder {
     private int radius, height;
     

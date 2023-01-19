@@ -1,5 +1,9 @@
 package geocalc;
 
+/**
+ * Class that defines a sphere. Has two methods and one instance var. (radius)
+ * @author humzahkha0143
+ */
 public class Sphere {
     private int radius;
     
