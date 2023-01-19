@@ -12,7 +12,7 @@ public class Sphere {
     }
     
     /**
-     * Calculates sphere's volume.
+     * Returns sphere's volume.
      * @return (4/3) * pi * radius^3
      */
     public static double getVolume() {
@@ -20,10 +20,23 @@ public class Sphere {
     }
     
     /**
-     * Calculates sphere's surface area.
+     * Returns sphere's surface area.
      * @return 4 * pi * radius^2
      */
     public static double getSurfaceArea() {
         return Math.pow(radius, 2) * Math.PI * 4;
     }
+    
+    /*
+     *        ---------       /--
+     *       / "HAPPY  \     /-\
+     *      /  BIRSDAY  \   |. .|
+     *      \  AP COMP  / ~ | V |
+     *       \   SCI!" /    |----\ 
+     *        ---------     |    ⁀⁀\
+     *                      |       \
+     *                      \\∖_____∕/
+     *                        || ||
+     *                      <=/ <=/
+     */
 }
