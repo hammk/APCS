@@ -19,14 +19,18 @@ public class Cone {
     
     /**
      * Returns volume of cone.
-     * @return (1/3) * pi * radius^2 * height
+     * (Precondition: radius > 0, height > 0)
+     * (Postcondition: return value > 0)
+     * @return pi * radius^2 * (height/3)
      */
     public double getVolume() {
-        return ((1/3) * Math.PI * Math.pow(radius, 2) * height);
+        return (Math.PI * Math.pow(radius, 2) * (height/3.0));
     }
     
     /**
      * Returns surface area of cone.
+     * (Precondition: radius > 0, height > 0)
+     * (Postcondition: return value > 0)
      * @return pi * radius * (radius + sqrt(height^2 + radius^2))
      */
     public double getSurfaceArea() {

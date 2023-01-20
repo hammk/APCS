@@ -4,17 +4,12 @@ public class GeoTester {
 
     public static void main(String[] args) {
         
-        Cone c1 = new Cone(3,5);
-        System.out.println(c1.getSurfaceArea());
-        System.out.println(c1.getVolume());
-        
-        Cylinder c2 = new Cylinder(3,5);
-        System.out.println(c2.getSurfaceArea());
-        System.out.println(c2.getVolume());
-        
-        Sphere c3 = new Sphere(5);
-        System.out.println(c3.getSurfaceArea());
-        System.out.println(c3.getVolume());
+        System.out.println("Cone\n" + Geometry.getConeArea(3, 5));
+        System.out.println(Geometry.getConeVolume(3, 5));
+        System.out.println("Cylinder\n" + Geometry.getCylinderArea(3, 5));
+        System.out.println(Geometry.getCylinderVolume(3, 5));
+        System.out.println("Sphere\n" + Geometry.getSphereArea(3));
+        System.out.println(Geometry.getSphereVolume(3));
 
     }
 
