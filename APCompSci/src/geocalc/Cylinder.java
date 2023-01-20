@@ -19,7 +19,9 @@ public class Cylinder {
     
     /**
      * Returns volume of cylinder.
-     * @return pi * r^2 * h
+     * (Precondition: radius > 0, height > 0)
+     * (Postcondition: return value > 0)
+     * @return pi * radius^2 * height
      */
     public double getVolume() {
         return (Math.PI * Math.pow(radius, 2) * height);
@@ -27,6 +29,8 @@ public class Cylinder {
     
     /**
      * Returns surface area of cylinder.
+     * (Precondition: radius > 0, height > 0)
+     * (Postcondition: return value > 0)
      * @return pi * 2 * radius * (radius + height)
      */
     public double getSurfaceArea() {

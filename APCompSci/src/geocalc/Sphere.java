@@ -17,6 +17,8 @@ public class Sphere {
     
     /**
      * Returns sphere's volume.
+     * (Precondition: radius > 0)
+     * (Postcondition: return value > 0)
      * @return (4/3) * pi * radius^3
      */
     public double getVolume() {
@@ -25,6 +27,8 @@ public class Sphere {
     
     /**
      * Returns sphere's surface area.
+     * (Precondition: radius > 0
+     * (Postcondition: return value > 0))
      * @return 4 * pi * radius^2
      */
     public double getSurfaceArea() {
