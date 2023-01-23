@@ -11,6 +11,8 @@ public class Geometry {
      * Returns volume of a sphere with a given radius.
      * @param r - Sphere radius.
      * @return Sphere volume.
+     * (Precondition: r > 0)
+     * (Postcondition: return > 0)
      */
     public static double getSphereVolume(int r) {
         Sphere s1 = new Sphere (r);
@@ -21,6 +23,8 @@ public class Geometry {
      * Returns surface area of a sphere with a given radius.
      * @param r - Sphere radius.
      * @return Sphere surface area.
+     * (Precondition: r > 0)
+     * (Postcondition: return > 0)
      */
     public static double getSphereArea(int r) {
         Sphere s1 = new Sphere (r);
@@ -32,6 +36,8 @@ public class Geometry {
      * @param r - Cylinder radius.
      * @param h - Cylinder height.
      * @return Cylinder volume.
+     * (Precondition: r > 0, h > 0)
+     * (Postcondition: return > 0)
      */
     public static double getCylinderVolume(int r, int h) {
         Cylinder s2 = new Cylinder (r, h);
@@ -43,6 +49,8 @@ public class Geometry {
      * @param r - Cylinder radius.
      * @param h - Cylinder height.
      * @return Cylinder surface area.
+     * (Precondition: r > 0, h > 0)
+     * (Postcondition: return > 0)
      */
     public static double getCylinderArea(int r, int h) {
         Cylinder s2 = new Cylinder (r, h);
@@ -54,6 +62,8 @@ public class Geometry {
      * @param r - Cone radius.
      * @param h - Cone height.
      * @return Cone volume.
+     * (Precondition: r > 0, h > 0)
+     * (Postcondition: return > 0)
      */
     public static double getConeVolume(int r, int h) {
         Cone s3 = new Cone (r, h);
@@ -65,6 +75,8 @@ public class Geometry {
      * @param r - Cone radius.
      * @param h - Cone height.
      * @return Cone surface area.
+     * (Precondition: r > 0, h > 0)
+     * (Postcondition: return > 0)
      */
     public static double getConeArea(int r, int h) {
         Cone s3 = new Cone (r, h);
