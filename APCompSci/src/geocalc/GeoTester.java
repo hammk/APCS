@@ -1,5 +1,8 @@
 package geocalc;
 
+import java.awt.Rectangle;
+import java.awt.geom.Ellipse2D;
+
 public class GeoTester {
 
     public static void main(String[] args) {
@@ -9,8 +12,10 @@ public class GeoTester {
         System.out.println("Cylinder\n" + Geometry.getCylinderArea(3, 5));
         System.out.println(Geometry.getCylinderVolume(3, 5));
         System.out.println("Sphere\n" + Geometry.getSphereArea(3));
-        System.out.println(Geometry.getSphereVolume(3));
-
+        System.out.println(Geometry.getSphereVolume(3) + "\n");
+        
+        System.out.println("2D\n" + Geometry.getEllipseArea(new Ellipse2D.Double(0.0, 0.0, 3.0, 5.0)));
+        System.out.println(Geometry.getRectangleArea(new Rectangle(0, 0, 3, 5)));
     }
 
 }

@@ -1,5 +1,8 @@
 package geocalc;
 
+import java.awt.Rectangle;
+import java.awt.geom.Ellipse2D;
+
 /**
  * A wrapper of sorts for the Cylinder, Cone, and Sphere classes.
  * Static versions of each shape class's methods provided (returning volume/surface area)
@@ -82,4 +85,27 @@ public class Geometry {
         Cone s3 = new Cone (r, h);
         return s3.getSurfaceArea();
     }
+    
+    /**
+     * Given
+     * @param elpse - Ellipse2D.Double object
+     * @return Area of ellipse.
+     * (Precondition: elpse.height > 0, elpse.width > 0)
+     * (Postcondition: return > 0)
+     */
+    public static double getEllipseArea(Ellipse2D.Double elpse) {
+        return Math.PI * (elpse.height * elpse.width);
+    }
+    
+    /**
+     * Uses Rectangle instance vars height and width to return area.
+     * @param rect - Rectangle object
+     * @return Area of rectangle.
+     * (Precondition: rect.width > 0, rect.height > 0)
+     * (Postcondition: return > 0)
+     */
+    public static double getRectangleArea(Rectangle rect) {
+        return rect.width * rect.height;
+    }
+    
 }
