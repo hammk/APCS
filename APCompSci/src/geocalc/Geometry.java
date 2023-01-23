@@ -87,7 +87,7 @@ public class Geometry {
     }
     
     /**
-     * Given
+     * Uses Ellipse2D instance vars height and width to calculate area.
      * @param elpse - Ellipse2D.Double object
      * @return Area of ellipse.
      * (Precondition: elpse.height > 0, elpse.width > 0)
