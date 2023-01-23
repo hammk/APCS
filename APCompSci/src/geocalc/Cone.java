@@ -12,6 +12,7 @@ public class Cone {
      * @param nR - New Radius
      * @param nH - New Height
      * (Precondition: nR > 0, nH > 0)
+     * (Postcondition: radius > 0, height > 0)
      */
     public Cone (int nR, int nH) {
         radius = nR;

@@ -11,6 +11,7 @@ public class Sphere {
      * Default constructor; sets instance var radius.
      * @param nR - Radius to define sphere with.
      * (Precondition: nR > 0)
+     * (Postcondition: radius > 0)
      */
     public Sphere (int nR) {
         radius = nR;
