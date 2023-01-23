@@ -11,6 +11,7 @@ public class Cone {
      * Default constructor; sets instance vars radius and height.
      * @param nR - New Radius
      * @param nH - New Height
+     * (Precondition: nR > 0, nH > 0)
      */
     public Cone (int nR, int nH) {
         radius = nR;
@@ -18,20 +19,20 @@ public class Cone {
     }
     
     /**
-     * Returns volume of cone.
+     * Solves pi * radius^2 * (height/3).
      * (Precondition: radius > 0, height > 0)
      * (Postcondition: return value > 0)
-     * @return pi * radius^2 * (height/3)
+     * @return Volume of cone.
      */
     public double getVolume() {
         return (Math.PI * Math.pow(radius, 2) * (height/3.0));
     }
     
     /**
-     * Returns surface area of cone.
+     * Solves pi * radius * (radius + sqrt(height^2 + radius^2)).
      * (Precondition: radius > 0, height > 0)
      * (Postcondition: return value > 0)
-     * @return pi * radius * (radius + sqrt(height^2 + radius^2))
+     * @return Surface area of cone.
      */
     public double getSurfaceArea() {
         double pyt = Math.sqrt(Math.pow(radius, 2) + Math.pow(height, 2));

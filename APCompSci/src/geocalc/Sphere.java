@@ -10,26 +10,27 @@ public class Sphere {
     /**
      * Default constructor; sets instance var radius.
      * @param nR - Radius to define sphere with.
+     * (Precondition: nR > 0)
      */
     public Sphere (int nR) {
         radius = nR;
     }
     
     /**
-     * Returns sphere's volume.
+     * Solves (4/3) * pi * radius^3.
      * (Precondition: radius > 0)
      * (Postcondition: return value > 0)
-     * @return (4/3) * pi * radius^3
+     * @return Volume of defined Sphere.
      */
     public double getVolume() {
         return ((4/3) * Math.PI * Math.pow(radius, 3));
     }
     
     /**
-     * Returns sphere's surface area.
+     * Solves 4 * pi * radius^2.
      * (Precondition: radius > 0
      * (Postcondition: return value > 0))
-     * @return 4 * pi * radius^2
+     * @return Surface area of defined Sphere.
      */
     public double getSurfaceArea() {
         return Math.pow(radius, 2) * Math.PI * 4;
