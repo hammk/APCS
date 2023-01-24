@@ -13,11 +13,13 @@ public class CollegeStudent {
     private String lName;
     private String major;  
     private int gradYear;
+    private int id;
+    private static int counter;
     
     /**
-     * Default constructor; sets string instance vars fName, lName, major, and int instance var gradYear
-     * (Precondition: gY > 2022)
-     * (Postcondition: gradYear > 2022)
+     * Default constructor; sets string instance vars fName, lName, major, and int instance vars gradYear and incremented id
+     * (Precondition: gY > 2022, nI > 0)
+     * (Postcondition: gradYear > 2022, id > 0)
      * @param nF - New First Name
      * @param nL - New Last Name
      * @param mJ - New Major
@@ -28,6 +30,7 @@ public class CollegeStudent {
         lName = nL;
         major = mJ;
         gradYear = gY;
+        id = counter++;
     }
     
     /**
@@ -36,23 +39,56 @@ public class CollegeStudent {
      * @return "Hamm Khan" - fName = "Hamm", lName = "Khan"
      */
     public String getName() {
+        if(fName.isEmpty() || lName.isEmpty())
+            throw new IllegalArgumentException();
         return fName + " " + lName;
     }
     
+    /**
+     * (Precondition: major.isEmpty == false)
+     * (Postcondition: return.isEmpty == false)
+     * @return major
+     */
     public String getMajor() {
+        if(major.isEmpty())
+            throw new IllegalArgumentException();
         return major;
     }
-
+    
+    /**
+     * @param major - Major to set.
+     */
     public void setMajor(String major) {
         this.major = major;
     }
-
+    
+    /**
+     * (Precondition: gradYear > 2022)
+     * (Postcondition: return > 2022)
+     * @return gradYear
+     */
     public int getGradYear() {
+        if(gradYear <= 2022)
+            throw new IllegalArgumentException();
         return gradYear;
     }
 
+    /**
+     * (Precondition: gradYear > 2022)
+     * @param gradYear - year to set 
+     */
     public void setGradYear(int gradYear) {
+        if(gradYear <= 2022)
+            throw new IllegalArgumentException();
         this.gradYear = gradYear;
+    }
+
+    /**
+     * (Precondition: id > 0)
+     * @return id
+     */
+    public int getId() {
+        return id;
     }
     
 }
