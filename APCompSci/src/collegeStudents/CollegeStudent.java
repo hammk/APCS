@@ -56,6 +56,7 @@ public class CollegeStudent {
     }
     
     /**
+     * (Precondition: major.isEmpty == false)
      * @param major - Major to set.
      */
     public void setMajor(String major) {
