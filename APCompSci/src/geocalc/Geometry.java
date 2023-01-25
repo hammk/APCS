@@ -2,6 +2,7 @@ package geocalc;
 
 import java.awt.Rectangle;
 import java.awt.geom.Ellipse2D;
+import java.awt.geom.Point2D;
 
 /**
  * A wrapper of sorts for the Cylinder, Cone, and Sphere classes.
@@ -106,6 +107,28 @@ public class Geometry {
      */
     public static double getRectangleArea(Rectangle rect) {
         return rect.width * rect.height;
+    }
+    
+    /**
+     * Uses two points to determine slope.
+     * (Precondition: pt1.distance(pt2) != 0)
+     * @param pt1 - Point2D.Double object.
+     * @param pt2 - Point2D.Double object.
+     * @return -999 if pt1 position is same as pt2
+     */
+    public static double getSlope(Point2D.Double pt1, Point2D.Double pt2) {
+        if(pt1.distance(pt2) > 0) {
+            
+            double ptx = 0;
+            double pty = 0;
+            if(pt2.x > pt1.x) ptx = pt2.x - pt1.x;
+            else ptx = pt1.x - pt2.x;
+            if(pt2.y > pt1.y) pty = pt2.y - pt1.y;
+            else pty = pt1.y - pt2.y;
+            return ptx/pty;
+            
+        }
+        return -999.0;
     }
     
 }
