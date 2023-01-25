@@ -14,7 +14,7 @@ public class CGTest {
         System.out.println(st2.getGradYear());
         System.out.println(st2.getMajor());
         System.out.println(st2.getName());
-        
+        System.out.println(st2.toString());
 
     }
 

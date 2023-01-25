@@ -92,4 +92,11 @@ public class CollegeStudent {
         return id;
     }
     
+    /**
+     * Overwrites toString with one that returns information about a student.
+     */
+    public String toString() {
+        return "Name: " + getName() + "\nMajor: " + major + "\nGraduation Year: " + gradYear + "\nStudent ID: " + id;
+    }
+    
 }
