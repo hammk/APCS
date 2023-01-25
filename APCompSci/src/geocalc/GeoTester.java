@@ -21,6 +21,7 @@ public class GeoTester {
         
         System.out.println("Slope\n" + Geometry.getSlope(new Point2D.Double(3.0, 2.0), new Point2D.Double(4.0, 5.0)));
         System.out.println(Geometry.getSlope(new Point2D.Double(3,5), new Point2D.Double(3,5)));
+        System.out.println(Geometry.getSlope(new Point2D.Double(3,5), new Point2D.Double(5,5)));
     }
 
 }

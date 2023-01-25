@@ -111,7 +111,7 @@ public class Geometry {
     
     /**
      * Uses two points to determine slope.
-     * (Precondition: pt1.distance(pt2) != 0)
+     * (Precondition: pt1.x != pt2.x,)
      * @param pt1 - Point2D.Double object.
      * @param pt2 - Point2D.Double object.
      * @return -999 if pt1 position is same as pt2
@@ -121,10 +121,13 @@ public class Geometry {
             
             double ptx = 0;
             double pty = 0;
-            if(pt2.x > pt1.x) ptx = pt2.x - pt1.x;
-            else ptx = pt1.x - pt2.x;
-            if(pt2.y > pt1.y) pty = pt2.y - pt1.y;
-            else pty = pt1.y - pt2.y;
+                if(pt2.x > pt1.x) ptx = pt2.x - pt1.x;
+                    else if(pt2.x == pt1.x) return -999;
+                    else ptx = pt1.x - pt2.x;
+                
+                if(pt2.y > pt1.y) pty = pt2.y - pt1.y;
+                    else if(pt2.y == pt1.y) pty = 1;
+                    else pty = pt1.y - pt2.y;
             return ptx/pty;
             
         }
