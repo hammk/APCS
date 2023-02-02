@@ -22,6 +22,7 @@ public class Person {
     
     /**
      * Overridden toString that returns defined person's instance vars.
+     *  (Precondition: Name is the person's name, and Year is their birthyear.)
      * @throws IllegalArgumentException if Name is empty.
      */
     public String toString() {

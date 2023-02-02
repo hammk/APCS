@@ -23,6 +23,7 @@ public class Instructor extends Person {
     
     /**
      * Overridden toString that returns defined instructor's instance vars.
+     *  (Precondition: Name is the student's name and Major is the student's future major.)
      * @throws IllegalArgumentException if Name is empty.
      */
     public String toString(){
