@@ -1,5 +1,8 @@
 package humanInherit;
-
+/**
+ * This subclass (of Person) defines an instructor.
+ * @author humzahkha0143
+ */
 public class Instructor extends Person {
     
     private double salary;

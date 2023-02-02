@@ -1,5 +1,8 @@
 package humanInherit;
-
+/**
+ * This class defines a person.
+ * @author humzahkha0143
+ */
 public class Person {
     
     public String name;

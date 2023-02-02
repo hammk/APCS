@@ -1,5 +1,8 @@
 package humanInherit;
-
+/**
+ * This subclass (of Person) defines a Student.
+ * @author humzahkha0143
+ */
 public class Student extends Person {
     
     private String major;
