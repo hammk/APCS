@@ -1,44 +1,42 @@
 package humanInherit;
 
 public class Person {
-    private String name;
-    private int year;
     
+    public String name;
+    public int year;
+    
+    /**
+     * Default constructor; defining a person
+     * by their name and year of birth.
+     * (Precondition: Name represent's person's name, Year represents the year they were born.)
+     * @param n - Name to set.
+     * @param y - Year to set.
+     */
     public Person(String n, int y) {
-        setName(n);
-        setYear(y);
+        name = n;
+        year = y;
     }
     
+    /**
+     * Overridden toString that returns defined person's instance vars.
+     * @throws IllegalArgumentException if Name is empty.
+     */
     public String toString() {
-        return "Person Name: " + getName() + ", Birth Year: " + getYear();
+        if(name.isEmpty()) throw new IllegalArgumentException();
+        return "Person Name: " + name + ", Birth Year: " + year;
     }
-
-    /**
-     * @return the name
+    
+    /*
+     *        ---------        /--
+     *       / "HAPPY  \      /-\
+     *      /  BIRSDAY  \    |. .|
+     *      \  AP COMP  / ~  | V |
+     *       \   SCI!" /    /----\ 
+     *        ---------     |    ⁀⁀\________
+     *                      |       \/  /\ /
+     *                      \\∖_____∕/⁀⁀⁀⁀
+     *                          || ||
+     *                        <=/ <=/
      */
-    public String getName() {
-        return name;
-    }
-
-    /**
-     * @param name the name to set
-     */
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    /**
-     * @return the year
-     */
-    public int getYear() {
-        return year;
-    }
-
-    /**
-     * @param year the year to set
-     */
-    public void setYear(int year) {
-        this.year = year;
-    }
     
 }
