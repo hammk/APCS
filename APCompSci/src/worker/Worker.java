@@ -1,5 +1,9 @@
 package worker;
 
+/**
+ * @author humzahkha0143
+ */
+
 public abstract class Worker {
 
     private double rate;

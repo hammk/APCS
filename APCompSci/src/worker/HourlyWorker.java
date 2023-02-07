@@ -1,7 +1,17 @@
 package worker;
 
+/**
+ * @author humzahkha0143
+ */
+
 public class HourlyWorker extends Worker {
 
+    /**
+     * Default constructor; defines name of worker and their rate. 
+     * (Precondition: Name is a human name, Rate is reasonable by union standards.)
+     * @param n - Worker Name
+     * @param r - Worker Rate
+     */
     public HourlyWorker(String n, double r) {
         super(n, r);
     }
