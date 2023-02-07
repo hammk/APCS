@@ -18,13 +18,15 @@ public class SalariedWorker extends Worker {
         // TODO Auto-generated constructor stub
     }
 
-    /* (non-Javadoc)
-     * @see worker.Worker#computePay(int)
+    /**
+     * Regardless of hours worked, return the Worker's rate by 40.
+     * (Postcondition: If Sal's rate is $40/hr, if he works 50 hours $1600 will be returned. He will also get $1600 if he works 30 hours.)
+     * @param hrs - Hours of work.
+     * @return getRate()
      */
     @Override
     public double computePay(int hrs) {
-        if(hrs <= 40) return super.getRate() * hrs;
-        return (super.getRate() * 1.5) * hrs;
+        return super.getRate() * 40;
     }
 
 }
