@@ -20,7 +20,7 @@ public class BankAccount
       Constructs a bank account with a given balance
       @param initialBalance the initial balance
    */
-   public BankAccount(double initialBalance) throws NegativeInitialStateException
+   public BankAccount(double initialBalance)
    {  
        if(initialBalance < 0) throw new NegativeInitialStateException("Balance is below 0!");
        balance = initialBalance;
@@ -30,9 +30,9 @@ public class BankAccount
       Deposits money into the bank account.
       @param amount the amount to deposit
    */
-   public void deposit(double amount) throws NegativeAmountException
+   public void deposit(double amount)
    {  
-       if(amount > balance) throw new NegativeAmountException("You can't just DEPOSIT a NEGATIVE amount of money, bro!");
+       if(amount < balance) throw new NegativeAmountException("You can't just DEPOSIT a NEGATIVE amount of money, bro!");
        double newBalance = balance + amount;
        balance = newBalance;
    }
@@ -41,7 +41,7 @@ public class BankAccount
       Withdraws money from the bank account.
       @param amount the amount to withdraw
    */
-   public void withdraw(double amount) throws InvalidAmountException
+   public void withdraw(double amount)
    {   
        if(amount > balance) throw new InvalidAmountException("Can't take more than you have! Please take out a loan instead.");
        double newBalance = balance - amount;
