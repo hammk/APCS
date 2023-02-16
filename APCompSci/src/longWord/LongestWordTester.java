@@ -2,6 +2,7 @@ package longWord;
 
 import java.io.FileNotFoundException;
 import java.io.FileReader;
+import java.io.PrintWriter;
 import java.util.Scanner;
 
 public class LongestWordTester {
@@ -18,8 +19,19 @@ public class LongestWordTester {
             winner = in.nextLine();
             length = winner.length() + 1;
         }
-        System.out.println(length + "\n" + winner);
+        
         in.close();
+        
+        System.out.println(length + "\n" + winner + "\n Type in a name for the output file: ");
+        @SuppressWarnings("resource")
+        String name = new Scanner(System.in).next();
+        System.out.println("Writing to " + name + "...");
+        
+        PrintWriter txt = new PrintWriter(name + ".txt");
+        txt.write(winner);
+        txt.close();
+        
+        System.out.println("\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\ \n                |       \\ \n                \\∖_____∕/\n                  || ||\n                 <=/ <=/\n");
 
     }
 
