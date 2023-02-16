@@ -23,16 +23,17 @@ public class LongestWordTester {
         in.close();
         
         System.out.println(length + "\n" + winner + "\n Type in a name for the output file: ");
-        @SuppressWarnings("resource")
-        String name = new Scanner(System.in).next();
+        Scanner n = new Scanner(System.in);
+        String name = n.next();
+        n.close();
         System.out.println("Writing to " + name + "...");
         
         PrintWriter txt = new PrintWriter(name + ".txt");
         txt.write(winner);
         txt.close();
         
-        System.out.println("\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\ \n                |       \\ \n                \\∖_____∕/\n                  || ||\n                 <=/ <=/\n");
-
+        System.out.println("\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\_______ \n                |       \\ _/--/ \n                \\∖_____∕/ \n                  || ||\n                 <=/ <=/\n");
+        
     }
 
 }
