@@ -5,6 +5,12 @@ import java.io.FileReader;
 import java.io.PrintWriter;
 import java.util.Scanner;
 
+/**
+ * Class that picks out the longest word in a given text file.
+ * @author humzahkha0143
+ *
+ */
+
 public class LongestWordTester {
 
     public static void main(String[] args) throws FileNotFoundException {
@@ -15,10 +21,12 @@ public class LongestWordTester {
         int length = 0;
         String winner = "";
         
-        while(in.hasNext()) if(in.nextLine().length() > length) {
+        in.useDelimiter(" ");
+        
+        while(in.hasNext()) if(in.next().length() > length) {
             winner = in.nextLine();
-            length = winner.length() + 1;
         }
+        length = winner.length();
         
         in.close();
         
