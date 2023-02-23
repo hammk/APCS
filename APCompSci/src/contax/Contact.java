@@ -11,9 +11,9 @@ public class Contact extends Person {
     
     /**
      * Default constructor for a contact.
-     * @param age
-     * @param fN
-     * @param lN
+     * @param age - Given age.
+     * @param fN - Given First Name.
+     * @param lN - Given Last Name.
      */
     public Contact(int age, String fN, String lN) {
         super(age, fN, lN);
@@ -22,12 +22,12 @@ public class Contact extends Person {
     }
     
     /**
-     * @return
+     * @return Stored email 
      */
     public String getEMail() { return email; }
     
     /**
-     * @return
+     * @return State of object.
      */
     public String toString() { return "This contact's email is " + email; }
 

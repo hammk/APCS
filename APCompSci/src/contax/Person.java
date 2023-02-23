@@ -36,7 +36,7 @@ public class Person {
      */
     public void setLastName(String lN) {
         if(lName.length() >= 4) lName = lN;
-            else throw new IllegalArgumentException();
+            else throw new IllegalArgumentException("Last Name too Short!");
     }
     
     /**
