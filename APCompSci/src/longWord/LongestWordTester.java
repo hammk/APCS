@@ -6,7 +6,7 @@ import java.io.PrintWriter;
 import java.util.Scanner;
 
 /**
- * Class that picks out the longest word in a given text file.
+ * Class that picks out the longest word in a given text file. aha
  * @author humzahkha0143
  *
  */
