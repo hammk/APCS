@@ -1,5 +1,9 @@
 package recursion;
 
+/**
+ * @author humzahkha0143
+ */
+
 public class Recursion {
 
     /**
@@ -8,22 +12,15 @@ public class Recursion {
      * specific digits in num through recursion,
      * and the second part adds those digits.
      * @param num
-     * @return
+     * @return summation of num's digits
      */
     public static int getRecursion (int num) {
         if(num <= 0) throw new IllegalArgumentException("Negative number.");
         
         if (num == 1) return 1;
-
-        return num + getRecursion(num / 10);
+        return (num % 10) + getRecursion(num / 10);
     }
     
-    /**
-     * 
-     * @param num1
-     * @param num2
-     * @return
-     */
     public static int baseExp (int num1, int num2) {
         if(num1 <= 0 || num2 <= 0) throw new IllegalArgumentException("Negative number.");
         if(num2 == 1) return num1;
