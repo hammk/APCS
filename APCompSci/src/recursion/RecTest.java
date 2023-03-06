@@ -4,11 +4,16 @@ public class RecTest {
 
     public static void main(String[] args) {
 
-        System.out.println(Recursion.getRecursion(123456789));
+        System.out.println(Recursion.sumOfDgits(123456789));
         
         System.out.println(Recursion.baseExp(5, 3));
+        System.out.println(Recursion.baseExp(5, 1));
+        System.out.println(Recursion.baseExp(5, 0));
         
         System.out.println(Recursion.makeBackwards("Hello"));
+        
+        int[] a = {1,5,3,76,8,54,0};
+        System.out.println(Recursion.array(a, 7));
 
     }
 

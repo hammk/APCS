@@ -43,5 +43,29 @@ public class Recursion {
         
         return ch + makeBackwards(in.substring(0, ln - 1));
     }
+    
+    /**
+     * 
+     * @param a - Array of Ints.
+     * @param l - Length of Array.
+     * @return
+     */
+    public static int array(int[] a, int l) {
+        if(l == 1) return a[0];
+        
+        return array(a, l - 1);
+    }
+    
+    /**
+     * 
+     * @param dgts - Series of digits in a single int.
+     * @param num - 
+     * @return
+     */
+    public static int cntDig(int dgts, int num) {
+        if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
+        
+        return 5;
+    }
 
 }
