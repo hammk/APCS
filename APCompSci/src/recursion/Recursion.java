@@ -67,7 +67,7 @@ public class Recursion {
      * 
      * @param dgts - Series of digits in a single int.
      * @param num - Number below 10 to extrapolate from dgts.
-     * @return cnt - 
+     * @return cnt - Amount of times num has been extrapolated.
      */
     public static int cntDig(int dgts, int num) {
         int cnt = 0;
@@ -75,7 +75,7 @@ public class Recursion {
         if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
         if(dgts == 1) return 1;
         
-        if(cntDig(dgts % 10, dgts - 1) == num) cnt++;
+        if(cntDig(dgts % 10, num) == num) cnt++;
         
         return cnt;
     }
