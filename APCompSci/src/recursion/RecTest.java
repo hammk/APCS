@@ -4,7 +4,7 @@ public class RecTest {
 
     public static void main(String[] args) {
 
-        System.out.println(Recursion.sumOfDgits(123456789));
+        System.out.println(Recursion.sumOfDigits(123456789));
         
         System.out.println(Recursion.baseExp(5, 3));
         System.out.println(Recursion.baseExp(5, 1));
@@ -12,8 +12,9 @@ public class RecTest {
         
         System.out.println(Recursion.makeBackwards("Hello"));
         
-        int[] a = {1,5,3,76,8,54,0};
-        System.out.println(Recursion.array(a, 7));
+        int[] a = {1,5,3,76,8,54,15};
+        System.out.println(Recursion.findMinimum(a, 7));
+        System.out.println(Recursion.cntDig(1209401, 0));
 
     }
 

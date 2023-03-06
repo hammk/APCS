@@ -11,11 +11,11 @@ public class Recursion {
      * @param num - Multi-digit
      * @return summation of num's digits
      */
-    public static long sumOfDgits (long num) {
+    public static long sumOfDigits (long num) {
         if(num <= 0) throw new IllegalArgumentException("Negative number.");
         
         if (num == 1) return 1;
-        return (num % 10) + sumOfDgits(num / 10);
+        return (num % 10) + sumOfDigits(num / 10);
     }
     
     /**
@@ -45,27 +45,39 @@ public class Recursion {
     }
     
     /**
-     * 
+     * Determines the lowest number in an array using recursion.
+     * It cycles through an array, storing the lowest number it
+     * can find.
      * @param a - Array of Ints.
      * @param l - Length of Array.
      * @return
      */
-    public static int array(int[] a, int l) {
+    public static int findMinimum(int[] a, int l) {
+        
+        int min = 0;
         if(l == 1) return a[0];
         
-        return array(a, l - 1);
+        if(findMinimum(a, l - 1) < a[l - 1])
+            min = findMinimum(a, l - 1);
+                    
+        return min;
     }
     
     /**
      * 
      * @param dgts - Series of digits in a single int.
-     * @param num - 
-     * @return
+     * @param num - Number below 10 to extrapolate from dgts.
+     * @return cnt - 
      */
     public static int cntDig(int dgts, int num) {
-        if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
+        int cnt = 0;
         
-        return 5;
+        if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
+        if(dgts == 1) return 1;
+        
+        if(cntDig(dgts % 10, dgts - 1) == num) cnt++;
+        
+        return cnt;
     }
 
 }
