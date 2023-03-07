@@ -53,13 +53,11 @@ public class Recursion {
      * @param l - Length of Array.
      * @return Smallest number in array.
      */
-    public static int findMinimum(int[] arrayA, int l) {
+    public static int findMinimum(int[] arrayA, int len) {
         
         int min = 0;
-        if(l == 1) return arrayA[0];
-        
-        if(findMinimum(arrayA, l - 1) < arrayA[l - 1])
-            min = findMinimum(arrayA, l - 1);
+        if(len == 1) return arrayA[0];
+        min = Math.min(findMinimum(arrayA, len - 1), arrayA[len - 1]);
                     
         return min;
     }
@@ -79,7 +77,12 @@ public class Recursion {
         if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
         if((dgts / 10) == 0) return dgts;
         
-        if(cntDig(dgts % 10, num) == num) cnt++;
+        if(cntDig(dgts / 10, num) == num) cnt++;
+
+        //while(dgts / 10 != 0) {
+        //    if(dgts % 10 == num) cnt++;
+        //    dgts /= 10;
+        //} i still have to translate this :(
         
         return cnt;
     }
