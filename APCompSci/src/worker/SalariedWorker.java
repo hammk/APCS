@@ -14,7 +14,6 @@ public class SalariedWorker extends Worker {
      */
     public SalariedWorker(String n, double r) {
         super(n, r);
-        // TODO Auto-generated constructor stub
     }
 
     /**

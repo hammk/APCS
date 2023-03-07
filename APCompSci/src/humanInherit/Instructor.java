@@ -18,7 +18,6 @@ public class Instructor extends Person {
     public Instructor(String n, int y, double s) {
         super(n, y);
         salary = s;
-        // TODO Auto-generated constructor stub
     }
     
     /**
