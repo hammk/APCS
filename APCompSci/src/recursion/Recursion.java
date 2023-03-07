@@ -74,15 +74,16 @@ public class Recursion {
     public static int cntDig(int dgts, int num) {
         int cnt = 0;
         
-        if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
-        if((dgts / 10) == 0) return dgts;
+        if(dgts < 0) throw new IllegalArgumentException("dgts is negative!");
+        if(num >= 10) throw new IllegalArgumentException("num is beyond a single digit!");
+        if((dgts / 10) == 0 || (dgts % 10) == 0) return dgts;
         
-        if(cntDig(dgts / 10, num) == num) cnt++;
+        if(cntDig((dgts /* TODO: SOMETHING */), num) /* TODO: SOMETHING */ == num) cnt++;
 
         //while(dgts / 10 != 0) {
         //    if(dgts % 10 == num) cnt++;
         //    dgts /= 10;
-        //} i still have to translate this :(
+        //} // i still have to translate this :(
         
         return cnt;
     }
