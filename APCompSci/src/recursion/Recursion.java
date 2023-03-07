@@ -82,28 +82,5 @@ public class Recursion {
         if(dt == num) return 1 + cntDig(dgts / 10, num);
         return cntDig(dgts / 10, num);
     }
-    
-    /**
-     * It determines the given int ch when modded by 2.
-     * The result is added, multiplied by 10, and recursed.
-     * @param ch
-     * @return
-     */
-    public static String convertToBinary(int ch) {
-        int res = 0;
-        if(ch < 0) throw new IllegalArgumentException("ch is negative!");
-        if(ch == 0) return "";
-        
-        return "" + res;
-    }
-    
-    
-    public static String convertToOctal(int ch) {
-        int res = 0;
-        if(ch < 0) throw new IllegalArgumentException("ch is negative!");
-        if(ch == 0) return "";
-        
-        return "" + ch;
-    }
 
 }
