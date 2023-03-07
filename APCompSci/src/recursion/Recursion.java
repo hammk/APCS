@@ -73,18 +73,37 @@ public class Recursion {
      */
     public static int cntDig(int dgts, int num) {
         int cnt = 0;
+        int dt = 0;
         
         if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
-        if((dgts / 10) == 0) return dgts;
+        if(dgts == 0) return 0;
         
-        if(cntDig(dgts / 10, num) == num) cnt++;
-
-        //while(dgts / 10 != 0) {
-        //    if(dgts % 10 == num) cnt++;
-        //    dgts /= 10;
-        //} i still have to translate this :(
+        dt = dgts % 10;
+        if(dt == num) return 1 + cntDig(dgts / 10, num);
+        return cntDig(dgts / 10, num);
+    }
+    
+    /**
+     * It determines the given int ch when modded by 2.
+     * The result is added, multiplied by 10, and recursed.
+     * @param ch
+     * @return
+     */
+    public static String convertToBinary(int ch) {
+        int res = 0;
+        if(ch < 0) throw new IllegalArgumentException("ch is negative!");
+        if(ch == 0) return "";
         
-        return cnt;
+        return "" + res;
+    }
+    
+    
+    public static String convertToOctal(int ch) {
+        int res = 0;
+        if(ch < 0) throw new IllegalArgumentException("ch is negative!");
+        if(ch == 0) return "";
+        
+        return "" + ch;
     }
 
 }
