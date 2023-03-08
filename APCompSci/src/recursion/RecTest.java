@@ -12,9 +12,11 @@ public class RecTest {
         
         //System.out.println(Recursion.makeBackwards("Hello"));
         
-        int[] a = {24,5,3,76,8,54,15};
-        System.out.println(Recursion.findMinimum(a, 7));
-        System.out.println(Recursion.cntDig(1209401, 0));
+        //int[] a = {24,5,3,76,8,54,15};
+        //System.out.println(Recursion.findMinimum(a, 7));
+        //System.out.println(Recursion.cntDig(1209401, 0));
+        System.out.println(Recursion.convertToBinary(42));
+        System.out.println(Recursion.convertToOctal(42));
 
     }
 

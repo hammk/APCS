@@ -64,15 +64,15 @@ public class Recursion {
     
     /**
      * It counts the number of times a digit appears in a long number.
-     * It cycles through the digits of the number dgts similar to
-     * sumOfDigits and checks if they match the stored num. If so, a
-     * counter is incremented and at the end of the recursion, is returned.
+     * It takes the mod of the given int dgts, and compares them with
+     * given int num. If so, a recursive call is made with dgts being
+     * divided by 10. When dgts is 0, any matches will be tallied up
+     * and returned.
      * @param dgts - Series of digits in a single int.
      * @param num - Number below 10 to extrapolate from dgts.
      * @return cnt - Amount of times num has been extrapolated.
      */
     public static int cntDig(int dgts, int num) {
-        int cnt = 0;
         int dt = 0;
         
         if(num >= 10) throw new IllegalArgumentException("num exceeds one digit!");
@@ -92,7 +92,7 @@ public class Recursion {
     public static String convertToBinary(int ch) {
         if(ch < 0) throw new IllegalArgumentException("ch is negative!");
         if(ch == 0) return "0";
-        int bin = 0;
+        String bin = "";
         
         int md = ch % 2;
         
@@ -100,10 +100,14 @@ public class Recursion {
         bin += md;
         
         
-        return "" + bin;
+        return bin;
     }
     
-    
+    /**
+     * 
+     * @param ch
+     * @return
+     */
     public static String convertToOctal(int ch) {
         int res = 0;
         if(ch < 0) throw new IllegalArgumentException("ch is negative!");
