@@ -86,8 +86,8 @@ public class Recursion {
     /**
      * It determines the given int ch when modded by 2.
      * The result is added, multiplied by 10, and recursed.
-     * @param ch
-     * @return
+     * @param ch - Number to convert to binary.
+     * @return ch = 45 -> 101010
      */
     public static String convertToBinary(int ch) {
         if(ch < 0) throw new IllegalArgumentException("ch is negative!");
@@ -97,8 +97,7 @@ public class Recursion {
         int md = ch % 2;
         
         md *= 10;
-        bin += md;
-        
+        bin += Integer.parseInt(convertToBinary(md));
         
         return bin;
     }
