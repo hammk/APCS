@@ -84,33 +84,37 @@ public class Recursion {
     }
     
     /**
-     * It translates given int ch into binary form.
-     * The quotient and remainder are calculated out
-     * of ch, and both are recursed.
-     * @param ch - Number to convert to binary.
-     * @return ch = 45 -> 101010
+     * It translates given int num into binary form.
+     * The quotient of num / 2 is recursed, and the
+     * remainder is concantenated on the return value.
+     * @param num - Number to convert to binary.
+     * @return num = 45 -> 101010
      */
-    public static String convertToBinary(int ch) {
-        if(ch < 0) throw new IllegalArgumentException("ch is negative!");
-        if(ch == 0) return "";
+    public static String convertToBinary(int num) {
+        if(num < 0) throw new IllegalArgumentException("ch is negative!");
+        if(num == 0) return "";
                 
-        int rd = ch % 2;
-        int qt = ch / 2;
+        int rd = num % 2;
+        int qt = num / 2;
         
         return convertToBinary(qt) + rd + "";
     }
     
     /**
-     * 
-     * @param ch
-     * @return
+     * It translates given int num into octal form.
+     * The quotient of num / 8 is recursed, and the
+     * remainder is concantenated on the return value.
+     * @param num - Number to convert to cotal.
+     * @return num = 45 -> 52
      */
-    public static String convertToOctal(int ch) {
-        int res = 0;
-        if(ch < 0) throw new IllegalArgumentException("ch is negative!");
-        if(ch == 0) return "";
+    public static String convertToOctal(int num) {
+        if(num < 0) throw new IllegalArgumentException("ch is negative!");
+        if(num == 0) return "";
+                
+        int rd = num % 8;
+        int qt = num / 8;
         
-        return "" + res;
+        return convertToOctal(qt) + rd + "";
     }
 
 }

@@ -17,6 +17,7 @@ public class RecTest {
         //System.out.println(Recursion.cntDig(1209401, 0));
         System.out.println(Recursion.convertToBinary(42));
         System.out.println(Recursion.convertToOctal(42));
+        Recursion.convertToHex(42);
 
     }
 
