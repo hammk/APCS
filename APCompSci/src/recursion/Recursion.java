@@ -84,22 +84,20 @@ public class Recursion {
     }
     
     /**
-     * It determines the given int ch when modded by 2.
-     * The result is added, multiplied by 10, and recursed.
+     * It translates given int ch into binary form.
+     * The quotient and remainder are calculated out
+     * of ch, and both are recursed.
      * @param ch - Number to convert to binary.
      * @return ch = 45 -> 101010
      */
     public static String convertToBinary(int ch) {
         if(ch < 0) throw new IllegalArgumentException("ch is negative!");
-        if(ch == 0) return "0";
-        String bin = "";
+        if(ch == 0) return "";
+                
+        int rd = ch % 2;
+        int qt = ch / 2;
         
-        int md = ch % 2;
-        
-        md *= 10;
-        bin += Integer.parseInt(convertToBinary(md));
-        
-        return bin;
+        return convertToBinary(qt) + rd + "";
     }
     
     /**
