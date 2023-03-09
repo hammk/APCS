@@ -18,7 +18,11 @@ public class RecTest {
         System.out.println(Recursion.convertToBinary(42));
         System.out.println(Recursion.convertToOctal(42));
         Recursion.convertToHex(42);
-
+        int[] b = {2, 4, 5, 6, 7, 23, 70, 300};
+        System.out.println(Recursion.getMedian(b, 0, 7));
+        
     }
+
+}
 
 }

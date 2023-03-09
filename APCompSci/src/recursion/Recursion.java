@@ -141,9 +141,17 @@ public class Recursion {
      * @param array - Array of integers.
      * @return
      */
-    public static double getMedian(int[] array) {
+    public static double getMedian(int[] array, int st, int en) {
+        if(array.length <= en) throw new ArrayIndexOutOfBoundsException("Ending value out of bounds!");
+        if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
+        int tally = 0;
         
-        return 5.0;
+        for(int i = st; i < en; i++) {
+            tally += array[i];
+        }
+        return tally / array.length;
+                
+        //return 5.0;
     }
     
     public static String birb() {
