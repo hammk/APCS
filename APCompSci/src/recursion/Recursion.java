@@ -116,5 +116,38 @@ public class Recursion {
         
         return convertToOctal(qt) + rd + "";
     }
+    
+    /**
+     * It translates given int num into octal form.
+     * @param num
+     */
+    public static void convertToHex(int num) {
+        
+        if(num % 16 == 0) System.out.println(num / 16 + "0");
+        switch(num) {
+            case 15 : System.out.print("F");
+            case 14 : System.out.print("E");
+            case 13 : System.out.print("D");
+            case 12 : System.out.print("C");
+            case 11 : System.out.print("B");
+            case 10 : System.out.print("A");
+            default : System.out.print(num % 16);
+        }
+        
+    }
+    
+    /**
+     * 
+     * @param array - Array of integers.
+     * @return
+     */
+    public static double getMedian(int[] array) {
+        
+        return 5.0;
+    }
+    
+    public static String birb() {
+        return "\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\ \n                |       \\ \n                \\∖_____∕/\n                  || ||\n                 <=/ <=/\n";
+    }
 
 }
