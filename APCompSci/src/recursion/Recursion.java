@@ -119,11 +119,13 @@ public class Recursion {
     
     /**
      * It translates given int num into octal form.
+     * The quotient of num / 8 is printed; if it is
+     * above 10, it is wrapped to A-F.
      * @param num
      */
     public static void convertToHex(int num) {
         
-        if(num % 16 == 0) System.out.println(num / 16 + "0");
+        if(num % 16 == 0) System.out.println(birb() + "\n" + num / 16 + "0");
         switch(num) {
             case 15 : System.out.print("F");
             case 14 : System.out.print("E");
