@@ -91,7 +91,7 @@ public class Recursion {
      * @return num = 45 -> 101010
      */
     public static String convertToBinary(int num) {
-        if(num < 0) throw new IllegalArgumentException("ch is negative!");
+        if(num < 0) throw new IllegalArgumentException("num is negative!");
         if(num == 0) return "";
                 
         int rd = num % 2;
@@ -108,7 +108,7 @@ public class Recursion {
      * @return num = 45 -> 52
      */
     public static String convertToOctal(int num) {
-        if(num < 0) throw new IllegalArgumentException("ch is negative!");
+        if(num < 0) throw new IllegalArgumentException("num is negative!");
         if(num == 0) return "";
                 
         int rd = num % 8;
@@ -120,22 +120,25 @@ public class Recursion {
     /**
      * It translates given int num into octal form.
      * The quotient of num / 8 is printed; if it is
-     * above 10, it is wrapped to A-F.
+     * above 10, it is wrapped to A-F in a switch
+     * case before recursing.
      * @param num
      */
     public static void convertToHex(int num) {
-        
-        if(num % 16 == 0) System.out.println(birb() + "\n" + num / 16 + "0");
-        switch(num) {
+        if(num < 0) throw new IllegalArgumentException("num is negative!");
+        int qt = num / 16;
+        if(qt == 0) System.out.println(0);
+        int rd = num % 16;
+
+        switch(rd) {
             case 15 : System.out.print("F");
             case 14 : System.out.print("E");
             case 13 : System.out.print("D");
             case 12 : System.out.print("C");
             case 11 : System.out.print("B");
             case 10 : System.out.print("A");
-            default : System.out.print(num % 16);
+            default : convertToHex(qt);
         }
-        
     }
     
     /**
@@ -146,13 +149,11 @@ public class Recursion {
     public static double getMedian(int[] array, int st, int en) {
         if(array.length <= en) throw new ArrayIndexOutOfBoundsException("Ending value out of bounds!");
         if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
-        if(st < en) return array[st];
+        if(st <= en) return array[st];
         int tally = 0;
         tally += array[st];
 
         return getMedian(array, st + 1, en) / (double) (tally);
-                
-        //return 5.0;
     }
     
     /**

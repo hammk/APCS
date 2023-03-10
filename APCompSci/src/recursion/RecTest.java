@@ -15,8 +15,8 @@ public class RecTest {
         //int[] a = {24,5,3,76,8,54,15};
         //System.out.println(Recursion.findMinimum(a, 7));
         //System.out.println(Recursion.cntDig(1209401, 0));
-        System.out.println(Recursion.convertToBinary(42));
-        System.out.println(Recursion.convertToOctal(42));
+        //System.out.println(Recursion.convertToBinary(42));
+        //System.out.println(Recursion.convertToOctal(42));
         int[] b = {2, 4, 5, 6, 7, 23, 70, 300};
         System.out.println(Recursion.getMedian(b, 0, 7));
         Recursion.convertToHex(42);
