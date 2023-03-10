@@ -20,7 +20,7 @@ public class RecTest {
         int[] b = {2, 4, 5, 6, 7, 23, 70, 300};
         System.out.println(Recursion.getMedian(b, 0, 7));
         Recursion.convertToHex(42);
-        
+        System.out.println(Recursion.convertToHex(42.0));        
     }
 
 }

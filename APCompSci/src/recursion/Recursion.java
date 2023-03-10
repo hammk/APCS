@@ -118,38 +118,50 @@ public class Recursion {
     }
     
     /**
-     * It translates given int num into octal form.
-     * The quotient of num / 8 is printed; if it is
+     * It translates given int num into hex form.
+     * The result of num % 16 is stored; if it is
      * above 10, it is wrapped to A-F in a switch
-     * case before recursing.
+     * case and printed before recursing num / 16.
+     * If the result is below 10, it is printed.
      * @param num
      */
     public static void convertToHex(int num) {
         if(num < 0) throw new IllegalArgumentException("num is negative!");
-        int qt = num / 16;
-        if(qt == 0) System.out.println(0);
-        int rd = num % 16;
-
-        switch(rd) {
-            case 15 : System.out.print("F");
-            case 14 : System.out.print("E");
-            case 13 : System.out.print("D");
-            case 12 : System.out.print("C");
-            case 11 : System.out.print("B");
-            case 10 : System.out.print("A");
-            default : convertToHex(qt);
+        if(num / 16 != 0) {
+            
+            int rd = num % 16;
+            String choice = "";
+            
+            switch(rd) {
+                case 15 : choice = "F";
+                case 14 : choice = "E";
+                case 13 : choice = "D";
+                case 12 : choice = "C";
+                case 11 : choice = "B";
+                case 10 : choice = "A";
+                default : convertToHex(num / 16);
+            }
+            
+            System.out.println(choice);
         }
+        else {
+            System.out.print(num);
+        }
+        
     }
     
     /**
      * 
-     * @param array - Array of integers.
-     * @return
+     * @param array - Array to calculate median.
+     * @param st - Starting value. Must be within array's range.
+     * @param en - Ending value. Must be within array's range.
+     * @return array = {2, 4, 5, 6, 7, 23, 70, 300, st = 0, en = 7 should return 6.5
      */
     public static double getMedian(int[] array, int st, int en) {
         if(array.length <= en) throw new ArrayIndexOutOfBoundsException("Ending value out of bounds!");
         if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
-        if(st <= en) return array[st];
+        
+        if(st >= en) return array[st];
         int tally = 0;
         tally += array[st];
 
@@ -161,6 +173,58 @@ public class Recursion {
      */
     public static String birb() {
         return "\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\ \n                |       \\ \n                \\∖_____∕/\n                  || ||\n                 <=/ <=/\n";
+    }
+    
+    /**
+     * It translates given int num into hex form.
+     * The result of num % 16 is stored; if it is
+     * above 10, it is wrapped to A-F in a switch
+     * case and returned after recursing num / 16.
+     * If the result is below 10, it is printed.
+     * @param num
+     */
+    public static String convertToHex(double num) {
+        if(num < 0) throw new IllegalArgumentException("num is negative!");
+        if(num / 16.0 != 0) {
+            
+            int rd = (int) (num % 16);
+            String choice = "";
+            
+            switch(rd) {
+                case 15 : choice = "F";
+                case 14 : choice = "E";
+                case 13 : choice = "D";
+                case 12 : choice = "C";
+                case 11 : choice = "B";
+                case 10 : choice = "A";
+                default : convertToHex(num / 16);
+            }
+            
+            return choice;
+            
+        }
+        return("" + num);
+        
+    }
+    
+    /**
+     * 
+     * @param arr
+     * @return
+     */
+    public static int findInt(int[] arr) {
+        return 5;
+    }
+    
+    /**
+     * 
+     * @param height
+     * @return
+     */
+    public static int numTriRows(int height) {
+        if(height < 0) height = Math.abs(height);
+        if(height == 0);
+        return 5;
     }
 
 }
