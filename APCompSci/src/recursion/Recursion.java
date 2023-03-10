@@ -164,9 +164,8 @@ public class Recursion {
         if(array.length <= en) throw new ArrayIndexOutOfBoundsException("Ending value out of bounds!");
         if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
         
-        if(st >= en) return array[st];
-
-        return;
+        if((en - st) % 2 == 0) return array[array.length / 2];
+        return getMedian(array, st + 1, en);
     }
     
     /**
