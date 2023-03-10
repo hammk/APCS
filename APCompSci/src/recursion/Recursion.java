@@ -151,7 +151,10 @@ public class Recursion {
     }
     
     /**
-     * 
+     * It first calulates if array's length is even.
+     * If so, it just returns the middle index. If it
+     * is odd, search recursively for the two middle
+     * values and divide them.
      * @param array - Array to calculate median.
      * @param st - Starting value. Must be within array's range.
      * @param en - Ending value. Must be within array's range.
@@ -162,10 +165,8 @@ public class Recursion {
         if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
         
         if(st >= en) return array[st];
-        int tally = 0;
-        tally += array[st];
 
-        return getMedian(array, st + 1, en) / (double) (tally);
+        return;
     }
     
     /**
@@ -209,11 +210,17 @@ public class Recursion {
     
     /**
      * 
-     * @param arr
+     * @param arr - Integer array.
+     * @param st - Index to begin looking at.
+     * @param len - Number to search for.
      * @return
      */
-    public static int findInt(int[] arr) {
-        return 5;
+    public static int findInt(int[] arr, int st, int len) {
+        int min = 0;
+        if(st == 0) return arr[0];
+        
+                    
+        return min;
     }
     
     /**
