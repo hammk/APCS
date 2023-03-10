@@ -146,16 +146,18 @@ public class Recursion {
     public static double getMedian(int[] array, int st, int en) {
         if(array.length <= en) throw new ArrayIndexOutOfBoundsException("Ending value out of bounds!");
         if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
+        if(st < en) return array[st];
         int tally = 0;
-        
-        for(int i = st; i < en; i++) {
-            tally += array[i];
-        }
-        return tally / array.length;
+        tally += array[st];
+
+        return getMedian(array, st + 1, en) / (double) (tally);
                 
         //return 5.0;
     }
     
+    /**
+     * birsday
+     */
     public static String birb() {
         return "\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\ \n                |       \\ \n                \\∖_____∕/\n                  || ||\n                 <=/ <=/\n";
     }

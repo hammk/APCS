@@ -21,7 +21,6 @@ public class RecTest {
         System.out.println(Recursion.getMedian(b, 0, 7));
         Recursion.convertToHex(42);
         
-        
     }
 
 }
