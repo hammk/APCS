@@ -166,8 +166,9 @@ public class Recursion {
         
         int length = en - st + 1;
         System.out.println(length);
+        System.out.println(length / 2 + st);
         if(length % 2 == 0) return (array[length / 2 - 1] + array[(length / 2)]) / 2.0;
-        return array[length / 2];
+        return array[length / 2 + st];
 
     }
     
