@@ -154,7 +154,7 @@ public class Recursion {
      * It first calulates if array's length is even.
      * If so, it just returns the middle index. If it
      * is odd, search recursively for the two middle
-     * values and divide them.
+     * values and divide them by 2.
      * @param array - Array to calculate median.
      * @param st - Starting value. Must be within array's range.
      * @param en - Ending value. Must be within array's range.
@@ -164,10 +164,10 @@ public class Recursion {
         if(array.length <= en) throw new ArrayIndexOutOfBoundsException("Ending value out of bounds!");
         if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
         
-        int sten = en - st;
-        array[sten + st];
-
-        return 5.0;
+        int length = en - st + 1;
+        System.out.println(length);
+        if(length % 2 == 0) return (array[length / 2 - 1] + array[(length / 2)]) / 2.0;
+        return array[length / 2];
 
     }
     
