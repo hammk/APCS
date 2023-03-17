@@ -1,5 +1,10 @@
 package descending;
 
+/**
+ * 
+ * Modified by author.
+ * @author humzahkha0143
+ */
 public class InsertionSorter
 {
 	

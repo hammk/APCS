@@ -2,6 +2,8 @@ package descending;
 
 /**
  This class sorts an array, using the merge sort algorithm.
+ Modified by author.
+ @author humzahkha0143
  */
  public class MergeSorter
  {

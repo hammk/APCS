@@ -3,6 +3,8 @@ package descending;
 /**
  This class sorts an array, using the selection sort
  algorithm.
+ Modified by author.
+ @author humzahkha0143
  */
  public class SelectionSorter
  {
