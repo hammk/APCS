@@ -154,7 +154,7 @@ public class Recursion {
      * It first calulates if array's length is even.
      * If so, it just returns the middle index. If it
      * is odd, search recursively for the two middle
-     * values and divide them.
+     * values and divide them by 2.
      * @param array - Array to calculate median.
      * @param st - Starting value. Must be within array's range.
      * @param en - Ending value. Must be within array's range.
@@ -164,8 +164,12 @@ public class Recursion {
         if(array.length <= en) throw new ArrayIndexOutOfBoundsException("Ending value out of bounds!");
         if(st < 0) throw new ArrayIndexOutOfBoundsException("Negative starting value!");
         
-        if((en - st) % 2 == 0) return array[array.length / 2];
-        return getMedian(array, st + 1, en);
+        int length = en - st + 1;
+        System.out.println(length);
+        System.out.println(length / 2 + st);
+        if(length % 2 == 0) return (array[length / 2 - 1] + array[(length / 2)]) / 2.0;
+        return array[length / 2 + st];
+
     }
     
     /**
@@ -175,62 +179,4 @@ public class Recursion {
         return "\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\ \n                |       \\ \n                \\∖_____∕/\n                  || ||\n                 <=/ <=/\n";
     }
     
-    /**
-     * It translates given int num into hex form.
-     * The result of num % 16 is stored; if it is
-     * above 10, it is wrapped to A-F in a switch
-     * case and returned after recursing num / 16.
-     * If the result is below 10, it is printed.
-     * @param num
-     */
-    public static String convertToHex(double num) {
-        if(num < 0) throw new IllegalArgumentException("num is negative!");
-        if(num / 16.0 != 0) {
-            
-            int rd = (int) (num % 16);
-            String choice = "";
-            
-            switch(rd) {
-                case 15 : choice = "F";
-                case 14 : choice = "E";
-                case 13 : choice = "D";
-                case 12 : choice = "C";
-                case 11 : choice = "B";
-                case 10 : choice = "A";
-                default : convertToHex(num / 16);
-            }
-            
-            return choice;
-            
-        }
-        return("" + num);
-        
-    }
-    
-    /**
-     * 
-     * @param arr - Integer array.
-     * @param st - Index to begin looking at.
-     * @param len - Number to search for.
-     * @return
-     */
-    public static int findInt(int[] arr, int st, int len) {
-        int min = 0;
-        if(st == 0) return arr[0];
-        
-                    
-        return min;
-    }
-    
-    /**
-     * 
-     * @param height
-     * @return
-     */
-    public static int numTriRows(int height) {
-        if(height < 0) height = Math.abs(height);
-        if(height == 0);
-        return 5;
-    }
-
 }
