@@ -52,7 +52,7 @@ package descending;
  		// the smaller element into a
  		while (iFirst < first. length && iSecond < second. length)
  		{
- 			if (first[iFirst] < second[iSecond])
+ 			if (first[iFirst] > second[iSecond])
  			{
  				a[j] = first[iFirst];
  				iFirst++;
