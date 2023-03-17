@@ -1,3 +1,5 @@
+package descending;
+
 /**
  This class sorts an array, using the merge sort algorithm.
  */
