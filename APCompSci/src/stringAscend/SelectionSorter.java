@@ -10,10 +10,10 @@ package stringAscend;
 	 *Constructs a selection sorter.
 	 *@param anArray the array to sort
  	 */
- 	public SelectionSorter(int[] anArray)
+ 	public SelectionSorter(String[] anArray)
  	{
  		a = anArray;
- 		}
+ 	}
 
  	/**
  	 *Sorts the array managed by this selection sorter.
@@ -37,7 +37,7 @@ package stringAscend;
  	{
  		int maxPos = from;
  		for (int i = from; i < a.length; i++)
- 		if (a[i] > a[maxPos]) maxPos = i;
+ 		if (a[i].compareTo(a[maxPos]) > 0) maxPos = i;
  			return maxPos;
  	}
 
@@ -48,10 +48,10 @@ package stringAscend;
  	 */
  	private void swap(int i, int j)
  	{
- 		int temp = a[i] ;
+ 		String temp = a[i] ;
  		a[i] = a[j];
  		a[j] = temp;
  	}
 
- 	private int[] a;
+ 	private String[] a;
  }

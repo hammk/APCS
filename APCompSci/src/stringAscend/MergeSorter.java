@@ -9,7 +9,7 @@ package stringAscend;
  	 *Constructs a merge sorter.
  	 *@param anArray the array to sort
  	 */
- 	public MergeSorter(int[] anArray)
+ 	public MergeSorter(String[] anArray)
  	{
  		a = anArray;
  	}
@@ -20,8 +20,8 @@ package stringAscend;
  	public void sort()
  	{
  		if (a.length <= 1) return;
- 		int[] first = new int[a.length / 2];
- 		int[] second = new int[a.length - first.length];
+ 		String[] first = new String[a.length / 2];
+ 		String[] second = new String[a.length - first.length];
  		System.arraycopy(a, 0, first, 0, first. length);
  		System.arraycopy(a, first.length, second, 0, second.length);
  		MergeSorter firstSorter = new MergeSorter(first);
@@ -37,7 +37,7 @@ package stringAscend;
  	 *@param first the first sorted array
  	 *@param second the second sorted array
  	 */
- 	private void merge(int[] first, int[] second)
+ 	private void merge(String[] first, String[] second)
  	{
  		// Merge both halves into the temporary array
 	
@@ -52,7 +52,7 @@ package stringAscend;
  		// the smaller element into a
  		while (iFirst < first. length && iSecond < second. length)
  		{
- 			if (first[iFirst] > second[iSecond])
+ 			if (first[iFirst].compareTo(second[iSecond]) > 0)
  			{
  				a[j] = first[iFirst];
  				iFirst++;
@@ -74,5 +74,5 @@ package stringAscend;
  		System.arraycopy(second, iSecond, a, j, second.length - iSecond);
  	}
 
- 	private int[] a;
+ 	private String[] a;
  }

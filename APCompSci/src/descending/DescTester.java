@@ -13,8 +13,8 @@ public class DescTester {
         MergeSorter mA = new MergeSorter(a);
         SelectionSorter sA = new SelectionSorter(a);
         
-        iA.sort();
-        //mA.sort();
+        //iA.sort();
+        mA.sort();
         //sA.sort();
         System.out.println();
         for(int i = 0; i < a.length; i++) {

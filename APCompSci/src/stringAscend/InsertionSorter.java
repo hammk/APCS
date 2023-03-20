@@ -6,7 +6,7 @@ public class InsertionSorter
     Constructs an insertion sorter.
     @param anArray the array to sort
      */
-    public InsertionSorter(int[] anArray)
+    public InsertionSorter(String[] anArray)
     {
         a = anArray;
     }
@@ -17,11 +17,11 @@ public class InsertionSorter
     {
         for (int i = 1; i < a.length; i ++)
         {
-            int next = a[i];
+            String next = a[i];
             // Find the insertion location
             // Move all larger elements up
             int j = i;
-            while (j > 0 && a[j - 1] > next)
+            while (j > 0 && a[j - 1].compareTo(next) < 0)
             {
                 a[j] = a[j - 1];
                 j--;
@@ -30,5 +30,5 @@ public class InsertionSorter
             a[j] = next;
         }
     }
-    private int[] a;
+    private String[] a;
 }
