@@ -2,6 +2,11 @@ package arrayListAscend;
 
 import java.util.ArrayList;
 
+/**
+ * modified by author
+ * @author humzahkha0143
+ *
+ */
 public class InsertionSorter
 {
 	
