@@ -9,7 +9,7 @@ public class InsertionSorter
  	*Constructs an insertion sorter.
  	*@param anArray the array to sort
 	*/
-	public InsertionSorter(ArrayList<String> anArray)
+	public InsertionSorter(ArrayList<Integer> anArray)
 	{
 		a = anArray;
 	}
@@ -20,18 +20,18 @@ public class InsertionSorter
 	{
 		for (int i = 1; i < a.size(); i ++)
 		{
-			String next = a.get(i);
+			int next = a.get(i);
 			// Find the insertion location
 			// Move all larger elements up
 			int j = i;
-			while (j > 0 && a.get(j - 1).compareTo(next) > 0)
+			while (j > 0 && a.get(j - 1) > next)
 			{
-				a.set(j, a.get(j - 1));
+			    a.set(j, a.get(j - 1));
 				j--;
 			}
 			// Insert the element
 			a.set(j, next);
 		}
 	}
-	private ArrayList<String> a;
+	private ArrayList<Integer> a;
 }

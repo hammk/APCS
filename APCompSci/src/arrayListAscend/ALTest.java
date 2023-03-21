@@ -5,19 +5,19 @@ import java.util.ArrayList;
 public class ALTest {
 
     public static void main(String[] args) {
-        ArrayList<String> strs = new ArrayList<String>();
+        ArrayList<Integer> ints = new ArrayList<Integer>();
         
-        strs.add("crablox");
-        strs.add("the steam deck is 10% off");
-        strs.add("thirty seven after six");
-        strs.add("hp smart card keyboard");
+        ints.add(1);
+        ints.add(2314);
+        ints.add(754);
+        ints.add(753);
         
-        System.out.println(strs.toString());
+        System.out.println(ints.toString());
         
-        InsertionSorter is = new InsertionSorter(strs);
+        InsertionSorter is = new InsertionSorter(ints);
         is.sort();
         
-        System.out.println(strs.toString());
+        System.out.println(ints.toString());
 
     }
 
