@@ -43,8 +43,8 @@ package binSearcher;
  		}
  		int pos = 0;
  		for(int i = 0; i < a.length - 1; i++) {
- 		    if(v > a[i]) pos = i; // value is greater than element
+ 		    if(v > a[i]) pos = i + 1; // value is greater than element
  		}
- 		return 0 - pos - 1;
+ 		return (pos * -1) - 1;
  	}
  }
