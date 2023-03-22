@@ -21,17 +21,17 @@ public class LongestWordTester {
         
         
         FileReader fr = null;
-        try {
+        //try {
             
             fr = new FileReader(fn);
             
-        } catch (FileNotFoundException e) {
+        //} catch (FileNotFoundException e) {
             
-            System.out.println("Please input a proper filename!\nYou may also input the full path of the file: ");
-            fn = in.next();
-            try {fr = new FileReader(fn);} catch (FileNotFoundException e1) { throw e1;} finally {in.close();}
+        //    System.out.println("Please input a proper filename!\nYou may also input the full path of the file: ");
+        //    fn = in.next();
+        //    try {fr = new FileReader(fn);} catch (FileNotFoundException e1) { throw e1;} finally {in.close();}
             
-        }
+        //}
         Scanner tx = new Scanner(fr);
         
         
@@ -60,6 +60,7 @@ public class LongestWordTester {
         txt.write(winner);
         txt.close();
         
+        in.close();
         
         System.out.println("\n  ---------       /-- \n / \"HAPPY  \\     /-\\ \n/  BIRSDAY  \\   |. .|\n\\  AP COMP  / ~ | V |\n \\   SCI!\" /    |----\\ \n  ---------     |    ⁀⁀\\_______ \n                |       \\ _/--/ \n                \\∖_____∕/ \n                  || ||\n                 <=/ <=/\n");
         

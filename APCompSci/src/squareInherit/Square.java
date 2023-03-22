@@ -18,8 +18,9 @@ public class Square extends Rectangle {
      * @param l - Side length of square.
      */
     public Square(int x, int y, int l) {
-        super(0, 0, l, l);
-        super.setFrameFromCenter(x, y, x + (l/2), y + (l/2));
+        super();
+        super.setLocation(x, y);
+        super.setSize(l, l);
     }
     
     /**

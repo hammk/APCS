@@ -26,8 +26,8 @@ public class Instructor extends Person {
      * @throws IllegalArgumentException if Name is empty.
      */
     public String toString(){
-        if(name.isEmpty()) throw new IllegalArgumentException();
-        return this.getClass().getSimpleName() + " Person Name: " + super.name + ", Birth Year: " + super.year + ", Salary: " + salary;
+        if(super.getName().isEmpty()) throw new IllegalArgumentException();
+        return super.toString() + ", Salary: " + salary;
     }
 
 }

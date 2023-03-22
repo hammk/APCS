@@ -5,8 +5,8 @@ package humanInherit;
  */
 public class Person {
     
-    public String name;
-    public int year;
+    private String name;
+    private int year;
     
     /**
      * Default constructor; defining a person
@@ -18,6 +18,14 @@ public class Person {
     public Person(String n, int y) {
         name = n;
         year = y;
+    }
+    
+    public String getName() {
+        return name;
+    }
+    
+    public int getYear() {
+        return year;
     }
     
     /**

@@ -17,7 +17,7 @@ public class BankAccountTester {
         try {
             BankAccount acctbk = new BankAccount(sc.nextDouble());
             acct = acctbk;
-        } catch (Exception e) {
+        } catch (NegativeInitialStateException e) {
             System.err.println(e.getMessage());
             sc.close();
             throw e;
@@ -26,7 +26,7 @@ public class BankAccountTester {
         System.out.println(acct.getBalance() + "\nPlease deposit some money into your account:");
         try {
             acct.deposit(sc.nextDouble());
-        } catch (Exception e) {
+        } catch (NegativeAmountException e) {
             System.err.println(e.getMessage());
             sc.close();
             throw e;
@@ -35,11 +35,11 @@ public class BankAccountTester {
         System.out.println(acct.getBalance() + "\nPlease withdraw some money out of your account: ");
         try {
             acct.withdraw(sc.nextDouble());
-        } catch (Exception e) {
+        } catch (InvalidAmountException e) {
             System.err.println("Please enter a valid amount.");
             try {
                 acct.withdraw(sc.nextDouble());
-            } catch (Exception e1) {
+            } catch (InvalidAmountException e1) {
                 System.err.println(e1.getMessage());
                 sc.close();
                 throw e1;

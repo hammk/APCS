@@ -26,8 +26,8 @@ public class Student extends Person {
      * @throws IllegalArgumentException if Name or Major are empty.
      */
     public String toString() {
-        if(name.isEmpty()) throw new IllegalArgumentException();
-        return this.getClass().getSimpleName() + " Person Name: " + super.name + ", Birth Year: " + super.year + ", Major: " + major;
+        if(super.getName().isEmpty()) throw new IllegalArgumentException();
+        return super.toString() + ", Major: " + major;
     }
     
 }
