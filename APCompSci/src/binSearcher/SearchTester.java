@@ -10,7 +10,9 @@ public class SearchTester {
         BinarySearcher search = new BinarySearcher(nums);
         
         System.out.println(search.search(81));
-        System.out.println(Arrays.binarySearch(nums, 81));
+        
+        System.out.println(search.search(10));
+        System.out.println(Arrays.binarySearch(nums, 10));
 
     }
 
