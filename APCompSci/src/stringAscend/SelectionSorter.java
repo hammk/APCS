@@ -22,8 +22,8 @@ package stringAscend;
  	{
  		for (int i = 0; i < a.length - 1; i++)
  		{
- 			int maxPos = maximumPosition(i);
- 			swap(maxPos, i);
+ 			int minPos = minimumPosition(i);
+ 			swap(minPos, i);
  		}
  	}
 
@@ -33,12 +33,12 @@ package stringAscend;
  	 *@return the position of the smallest element in the
  	 *range a[from] . . . a[a.length - 1]
  	 */
- 	private int maximumPosition(int from)
+ 	private int minimumPosition(int from)
  	{
- 		int maxPos = from;
+ 		int minPos = from;
  		for (int i = from; i < a.length; i++)
- 		if (a[i].compareTo(a[maxPos]) > 0) maxPos = i;
- 			return maxPos;
+ 		if (a[i].compareTo(a[minPos]) < 0) minPos = i;
+ 			return minPos;
  	}
 
  	/**

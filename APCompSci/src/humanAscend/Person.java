@@ -1,5 +1,11 @@
 package humanAscend;
 
+/**
+ * Represents a person's first and last name.
+ * @author humzahkha0143
+ *
+ */
+
 public class Person {
     
     private String fName;

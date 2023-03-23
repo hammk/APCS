@@ -21,7 +21,7 @@ public class InsertionSorter
             // Find the insertion location
             // Move all larger elements up
             int j = i;
-            while (j > 0 && a[j - 1].compareTo(next) < 0)
+            while (j > 0 && a[j - 1].compareTo(next) > 0)
             {
                 a[j] = a[j - 1];
                 j--;

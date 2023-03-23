@@ -52,7 +52,7 @@ package stringAscend;
  		// the smaller element into a
  		while (iFirst < first. length && iSecond < second. length)
  		{
- 			if (first[iFirst].compareTo(second[iSecond]) > 0)
+ 			if (first[iFirst].compareTo(second[iSecond]) < 0)
  			{
  				a[j] = first[iFirst];
  				iFirst++;

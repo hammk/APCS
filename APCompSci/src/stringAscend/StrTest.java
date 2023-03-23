@@ -9,7 +9,7 @@ public class StrTest {
         MergeSorter ms = new MergeSorter(strs);
         SelectionSorter ss = new SelectionSorter(strs);
         
-        //is.sort();
+        is.sort();
         //ms.sort();
         //ss.sort();
         
