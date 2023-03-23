@@ -20,7 +20,9 @@ public class HSortTest {
         System.out.println(list);
         
         InsertionSorter iS = new InsertionSorter(list);
-        //iS.sort();
+        iS.sort();
+        
+        System.out.println(list);
         
     }
 

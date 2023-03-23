@@ -43,8 +43,25 @@ public class Person {
         this.lName = lName;
     }
     
+    /**
+     * returns data on person
+     */
     public String toString() {
+        if(lName.isEmpty()) return getfName();
         return getfName() + " " + getlName();
     }
+    
+    /*
+     *        ---------        /--
+     *       / "HAPPY  \      /-\
+     *      /  BIRSDAY  \    |. .|
+     *      \  AP COMP  / ~  | V |
+     *       \   SCI!" /    /----\ 
+     *        ---------     |    ⁀⁀\________
+     *                      |       \/  /\ /
+     *                      \∖_____∕/⁀⁀⁀⁀
+     *                         || ||
+     *                        <=/<=/
+     */
     
 }
